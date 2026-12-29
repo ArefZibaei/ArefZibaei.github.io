@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arefzibaei.github.io/sitemap.xml
