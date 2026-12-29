@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [main, jamkesht-professional-upgrade]
+    branches: [main, "**"]
 permissions:
   contents: read
 jobs:
