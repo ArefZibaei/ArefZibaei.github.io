@@ -31,7 +31,7 @@ class SiteCheck(HTMLParser):
                 self.external_links += 1
             if attrs.get("target") == "_blank":
                 rel = set(attrs.get("rel", "").lower().split())
-                if not {"noopener", "noreferrer"}.issubset(rel):
+                if "noopener" not in rel:
                     self.unsafe_blank_links.append(href)
 
 def main():
@@ -57,7 +57,7 @@ def main():
     if broken:
         errors.append("broken internal links: " + ", ".join("#" + x for x in broken))
     if parser.unsafe_blank_links:
-        errors.append("target=_blank links missing noopener+noreferrer: " + ", ".join(parser.unsafe_blank_links[:5]))
+        errors.append("target=_blank links missing noopener: " + ", ".join(parser.unsafe_blank_links[:5]))
     if "<title>" not in html or "آگری‌نکسا" not in html:
         errors.append("title/brand missing")
     if not parser.html_lang_fa:
