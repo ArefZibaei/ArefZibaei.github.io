@@ -21,6 +21,11 @@
 ## انتشار
 تغییرات روی شاخه `jamkesht-professional-upgrade` آماده بررسی است. درخواست ادغام به `main` از طریق Pull Request انجام می‌شود. آدرس نهایی GitHub Pages تنها پس از بررسی تنظیمات Pages و استقرار واقعی تأیید می‌شود.
 
+## تحلیل رقابتی و الزامات محصول
+- تحلیل نمونه‌های ایرانی و جهانی: `docs/COMPETITIVE_LANDSCAPE.md`
+- الزامات محصول و معیارهای پذیرش: `docs/PRODUCT_REQUIREMENTS.md`
+- معماری امنیت و مرزهای IoT: `docs/SECURITY_ARCHITECTURE.md`
+
 ## منابع منتخب
 - [FAO Soils Portal](https://www.fao.org/soils-portal/)
 - [FAO-56 Crop Evapotranspiration](https://www.fao.org/4/X0490E/X0490E00.htm)
