@@ -1,0 +1,20 @@
+name: AgriNexa site checks
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, jamkesht-professional-upgrade]
+permissions:
+  contents: read
+jobs:
+  static-site-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate site structure
+        run: python scripts/check_site.py
